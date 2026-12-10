@@ -1,0 +1,1 @@
+# openhours-digital-site-template
